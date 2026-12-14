@@ -19,6 +19,7 @@ Upload the contents of `dist/` to the web host. Because the site uses clean URLs
 | URL         | Page                    |
 |-------------|-------------------------|
 | `/`         | Chinese home page       |
+| `/zhTw`     | Traditional home page   |
 | `/en`       | English home page       |
 | `/media`    | Photo gallery (Chinese) |
 | `/en/media` | Photo gallery (English) |

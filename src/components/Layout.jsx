@@ -23,7 +23,6 @@ export default function Layout({ lang }) {
   }, [pathname, hash]);
 
   const ctx = { lang, t };
-  console.log(ctx);
   return (
     <>
       <NavBar {...ctx} />
